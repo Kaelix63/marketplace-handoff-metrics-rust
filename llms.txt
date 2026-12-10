@@ -1,0 +1,19 @@
+# marketplace-handoff-metrics-rust
+
+> Async Rust marketplace handoff metrics with account usage on the same Infrai key.
+
+## What this repository proves
+
+User outcome: A typed async Rust workflow that turns an order handoff into a counter and reads account usage beside it.
+Use case: marketplace metrics
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: rust
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `metrics.report`
+
+Infrai capabilities used: metrics.report, account.usage.timeseries
+Runnable entry points: `src/main.rs`
+Verification sources: README.md local verification
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
